@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTTI Bhera | Government Technical Training Institute</title>
+    <meta name="description" content="Advance your technical career at Government Technical Training Institute Bhera. Explore short and long skilled programs, admissions, and more.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-graduation-cap"></i> GTTI <span>Bhera</span>
+            </a>
+            <nav class="navbar" id="navbar">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="#programs" class="nav-link">Programs</a></li>
+                    <li class="nav-item"><a href="#admissions" class="nav-link">Admissions</a></li>
+                    <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+                <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1920" alt="Technical Training" class="w-full h-full object-cover brightness-50">
+        </div>
+        <div class="container hero-content fade-in-onload">
+            <h1 class="hero-title">Advance Your Technical Career</h1>
+            <p class="hero-subtitle">Join Today — Explore Skilled Programs</p>
+            <div class="hero-buttons">
+                <a href="#admissions" class="btn btn-primary">Apply Now</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="section-title fade-in-scroll">
+                <h2>About Us</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text fade-in-scroll">
+                    <div class="about-box">
+                        <h3><i class="fas fa-bullseye"></i> Our Mission</h3>
+                        <p>To promote and provide demand-driven technical education & vocational training to empower the youth of Bhera with employable skills.</p>
+                    </div>
+                    <div class="about-box">
+                        <h3><i class="fas fa-eye"></i> Our Vision</h3>
+                        <p>To be the leading institute in TEVTA Punjab, fostering innovation, capability development, and excellence in technical domains for sustainable growth.</p>
+                    </div>
+                    <div class="about-box">
+                        <h3><i class="fas fa-history"></i> History</h3>
+                        <p>Govt. Technical Training Institute Bhera has been serving the community by bridging the skill gap and producing competent technicians recognized both nationally and internationally.</p>
+                    </div>
+                </div>
+                <!-- Team -->
+                <div class="team-wrapper fade-in-scroll">
+                    <h3 class="team-heading">Our Staff</h3>
+                    <div class="team-grid">
+                        <div class="team-card">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400" alt="Principal">
+                            <div class="team-info">
+                                <h4>Jane Doe</h4>
+                                <p>Principal</p>
+                            </div>
+                        </div>
+                        <div class="team-card">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400" alt="Instructor">
+                            <div class="team-info">
+                                <h4>Ali Khan</h4>
+                                <p>Senior Instructor</p>
+                            </div>
+                        </div>
+                        <div class="team-card">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=400" alt="Coordinator">
+                            <div class="team-info">
+                                <h4>Ahmed Raza</h4>
+                                <p>Training Coordinator</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs section-padding bg-light" id="programs">
+        <div class="container">
+            <div class="section-title fade-in-scroll">
+                <h2>Our Programs</h2>
+                <div class="title-underline"></div>
+                <p>Equipping students with modern technical and vocational skills.</p>
+            </div>
+            
+            <div class="filter-buttons fade-in-scroll">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="short">Short Courses (3-6 Months)</button>
+                <button class="filter-btn" data-filter="long">Long Courses (2 Years)</button>
+            </div>
+
+            <div class="programs-grid fade-in-scroll">
+                <!-- Short Courses -->
+                <div class="program-card" data-category="short">
+                    <i class="fas fa-laptop-code program-icon"></i>
+                    <h3>Computer Application</h3>
+                    <p class="duration">Duration: 6 Months</p>
+                    <p>Learn essential office applications, internet basics, and computer management.</p>
+                </div>
+                <div class="program-card" data-category="short">
+                    <i class="fas fa-drafting-compass program-icon"></i>
+                    <h3>Auto CAD</h3>
+                    <p class="duration">Duration: 3 Months</p>
+                    <p>Master drafting and design with the industry-standard AutoCAD software.</p>
+                </div>
+                
+                <!-- Long Courses -->
+                <div class="program-card" data-category="long">
+                    <i class="fas fa-bolt program-icon"></i>
+                    <h3>Electrician</h3>
+                    <p class="duration">Duration: 2 Years</p>
+                    <p>Comprehensive training in residential and commercial electrical systems and wiring.</p>
+                </div>
+                <div class="program-card" data-category="long">
+                    <i class="fas fa-microchip program-icon"></i>
+                    <h3>Electronics Application</h3>
+                    <p class="duration">Duration: 2 Years</p>
+                    <p>Deep dive into electronic circuits, device repair, and modern applications.</p>
+                </div>
+                <div class="program-card" data-category="long">
+                    <i class="fas fa-fan program-icon"></i>
+                    <h3>HVAC</h3>
+                    <p class="duration">Duration: 2 Years</p>
+                    <p>Heating, Ventilation, and Air Conditioning installation and system maintenance.</p>
+                </div>
+                <div class="program-card" data-category="long">
+                    <i class="fas fa-fire program-icon"></i>
+                    <h3>Welding</h3>
+                    <p class="duration">Duration: 2 Years</p>
+                    <p>Advanced welding techniques for industrial and structural applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions Section -->
+    <section class="admissions section-padding" id="admissions">
+        <div class="container">
+            <div class="section-title fade-in-scroll">
+                <h2>Admissions & Guidelines</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="admissions-content">
+                <div class="steps-wrapper">
+                    <div class="step fade-in-scroll">
+                        <div class="step-number">1</div>
+                        <div class="step-info">
+                            <h3>Choose Program</h3>
+                            <p>Select your desired short or long course based on your career goals.</p>
+                        </div>
+                    </div>
+                    <div class="step fade-in-scroll">
+                        <div class="step-number">2</div>
+                        <div class="step-info">
+                            <h3>Obtain Application</h3>
+                            <p>Get the admission form from the campus or download it online.</p>
+                        </div>
+                    </div>
+                    <div class="step fade-in-scroll">
+                        <div class="step-number">3</div>
+                        <div class="step-info">
+                            <h3>Submit Documents</h3>
+                            <p>Submit completed form along with academic records and CNIC/B-Form.</p>
+                        </div>
+                    </div>
+                    <div class="step fade-in-scroll">
+                        <div class="step-number">4</div>
+                        <div class="step-info">
+                            <h3>Interview & Selection</h3>
+                            <p>Attend an evaluation interview to confirm your seat in the program.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="admissions-card fade-in-scroll">
+                    <h3>Important Information</h3>
+                    <div class="dates-list">
+                        <div class="date-item">
+                            <i class="far fa-calendar-alt"></i>
+                            <div>
+                                <strong>Admissions Open:</strong> Follow TEVTA schedules for intakes.
+                            </div>
+                        </div>
+                        <div class="date-item">
+                            <i class="far fa-clock"></i>
+                            <div>
+                                <strong>Office Hours:</strong> Mon - Sat (8:00 AM - 2:00 PM)
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-primary btn-block"><i class="fas fa-download"></i> Download Brochure</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section-padding bg-light" id="gallery">
+        <div class="container">
+            <div class="section-title fade-in-scroll">
+                <h2>Institute Gallery</h2>
+                <div class="title-underline"></div>
+                <p>A glimpse into our training labs and campus activities.</p>
+            </div>
+            
+            <div class="gallery-grid fade-in-scroll">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800" alt="Lab Work 1">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1504917595217-d4bf590a36e6?auto=format&fit=crop&q=80&w=800" alt="Welding">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?auto=format&fit=crop&q=80&w=800" alt="Lab Work 2">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1563804822602-0e36b8a8bbbd?auto=format&fit=crop&q=80&w=800" alt="Computer Lab">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&q=80&w=800" alt="Electrical Work">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9?auto=format&fit=crop&q=80&w=800" alt="Campus">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-title fade-in-scroll">
+                <h2>Student Testimonials</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="testimonial-slider fade-in-scroll">
+                <div class="testimonial-slide active">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="quote-text">"GTTI Bhera changed my life. The practical training in the Computer Applications course gave me the skills to find a job quickly."</p>
+                    <div class="student-info">
+                        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&q=80&w=100" alt="Student">
+                        <div>
+                            <h4>Asad Mahmood</h4>
+                            <span>Computer Applications</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-slide">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="quote-text">"The Electrician diploma program is top-notch. The instructors are experienced and the labs are fully equipped."</p>
+                    <div class="student-info">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=100" alt="Student">
+                        <div>
+                            <h4>Sajjad Ali</h4>
+                            <span>Electrician (2 Years)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-slide">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="quote-text">"I highly recommend GTTI for anyone looking to build a career in HVAC. Hands-on learning is their biggest strength."</p>
+                    <div class="student-info">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100" alt="Student">
+                        <div>
+                            <h4>Kamran Hasan</h4>
+                            <span>HVAC</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-slide">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="quote-text">"Learning AutoCAD here was a great experience. The supportive environment at Bhera campus made all the difference."</p>
+                    <div class="student-info">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=100" alt="Student">
+                        <div>
+                            <h4>Sara Khan</h4>
+                            <span>Auto CAD</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding bg-light" id="contact">
+        <div class="container">
+            <div class="section-title fade-in-scroll">
+                <h2>Contact Us</h2>
+                <div class="title-underline"></div>
+                <p>Have questions? Reach out to us directly or visit our campus.</p>
+            </div>
+            
+            <div class="contact-wrapper fade-in-scroll">
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="Enter your email">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" required placeholder="Enter your phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" rows="5" required placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                    <div id="formSuccess" class="form-success hidden">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Thank you for contacting us!</h3>
+                        <p>We will get back to you shortly.</p>
+                    </div>
+                </div>
+                
+                <div class="contact-map">
+                    <iframe src="https://share.google/rHi6ISCMLDpQteNJe" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3><i class="fas fa-graduation-cap"></i> GTTI Bhera</h3>
+                    <p>Dedicated to delivering quality technical education and vocational training to empower the leaders of tomorrow.</p>
+                    <div class="social-links">
+                        <a href="https://web.facebook.com/GTTI.Bhera/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#programs">Courses/Programs</a></li>
+                        <li><a href="#admissions">Admissions</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contact Information</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Govt. Technical Training Institute, Bhera, Punjab, Pakistan</li>
+                        <li><i class="fas fa-phone-alt"></i> +92 312 4573764</li>
+                        <li><i class="fas fa-envelope"></i> info.gttibhera@yahoo.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Government Technical Training Institute Bhera. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div id="scrollToTop" class="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Gallery Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
